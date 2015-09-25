@@ -116,7 +116,7 @@ tar xvf peco_linux_amd64.tar.gz
 sudo cp -i peco_linux_amd64/peco /usr/local/bin
 ```
 
-- [ ] 鍵ファイル配置
+- [ ] GitHubにアクセスするための鍵ファイル配置
 ```
 # ローカルPCで実行
 scp -i ~/.ssh/isucon5-qualifier ~/.ssh/isucon5-qualifier ST20265@xxxxxxxxx:~/.ssh
@@ -131,11 +131,7 @@ chmod 600 ~/.ssh/isucon5-qualifier
 
 # 他メンバーの環境セットアップ
 
-- [ ] 鍵ファイル配置
-
-```
-vim ~/.ssh/authorized_keys
-```
+- [ ] GitHubにアクセスするための鍵ファイル配置
 
 ---
 
