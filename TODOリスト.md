@@ -118,9 +118,13 @@ sudo cp -i peco_linux_amd64/peco /usr/local/bin
 
 - [ ] 鍵ファイル配置
 ```
-touch ~/.ssh/authorized_keys
-chmod 600 ~/.ssh/authorized_keys
-vim ~/.ssh/authorized_keys
+# ローカルPCで実行
+scp -i ~/.ssh/isucon5-qualifier ~/.ssh/isucon5-qualifier ST20265@xxxxxxxxx:~/.ssh
+scp -i ~/.ssh/isucon5-qualifier ~/.ssh/isucon5-qualifier.pub ST20265@xxxxxxxxx:~/.ssh
+ssh -i ~/.ssh/isucon5-qualifier ST20265@xxxxxxxxx
+
+# サーバで実行
+chmod 600 ~/.ssh/isucon5-qualifier
 ```
 
 ---
