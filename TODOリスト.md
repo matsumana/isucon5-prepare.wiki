@@ -286,6 +286,8 @@ cat /proc/nginxやperlアプリケーションサーバのプロセスID/limits
 
 - [ ] インスタンス情報を登録する
 
+    __ISUCON5予選に使用しているGCP Project ID、ゾーン、インスタンスID__
+
 - [ ] APサーバがproductionモードになっているか確認する
 
 - [ ] 全てのSQLの実行計画を再確認
