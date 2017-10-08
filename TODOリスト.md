@@ -117,12 +117,6 @@ sudo cp -i peco_linux_amd64/peco /usr/local/bin
 
 - [ ] GitHubにアクセスするための鍵ファイル配置
 ```
-# ローカルPCで実行
-scp -i ~/.ssh/isucon7 ~/.ssh/isucon5-qualifier ST20265@xxxxxxxxx:~/.ssh/id_rsa
-scp -i ~/.ssh/isucon7 ~/.ssh/isucon5-qualifier.pub ST20265@xxxxxxxxx:~/.ssh/id_rsa.pub
-ssh -i ~/.ssh/isucon5-qualifier ST20265@xxxxxxxxx
-
-# サーバで実行
 mkdir ~/.ssh
 chmod 700 ~/.ssh
 vi ~/.ssh/isucon7
