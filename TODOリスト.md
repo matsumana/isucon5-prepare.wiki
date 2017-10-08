@@ -111,7 +111,7 @@ sed -i".bak" -E "s@cyan@green@g" ~/dotfiles/.zshrc
 
 ```
 cd
-curl -O -L https://github.com/peco/peco/releases/download/v0.3.3/peco_linux_amd64.tar.gz
+curl -O -L https://github.com/peco/peco/releases/download/v0.5.1/peco_linux_amd64.tar.gz
 tar xvf peco_linux_amd64.tar.gz
 sudo cp -i peco_linux_amd64/peco /usr/local/bin
 ```
