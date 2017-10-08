@@ -115,7 +115,6 @@ tar xvf peco_linux_amd64.tar.gz
 sudo cp -i peco_linux_amd64/peco /usr/local/bin
 ```
 
-- [ ] GitHubにアクセスするための鍵ファイル配置
 ```
 mkdir ~/.ssh
 chmod 700 ~/.ssh
@@ -128,12 +127,6 @@ Host github.com
     User git
     IdentityFile ~/.ssh/isucon7
 ```
-
----
-
-# 他メンバーの環境セットアップ
-
-- [ ] GitHubにアクセスするための鍵ファイル配置
 
 ---
 
