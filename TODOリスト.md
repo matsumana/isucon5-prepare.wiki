@@ -126,7 +126,12 @@ vi ~/.ssh/config
 Host github.com
     HostName github.com
     User git
-    IdentityFile ~/.ssh/isucon7
+    IdentityFile ~/.ssh/isucon7_app
+
+Host infra-github.com
+    HostName github.com
+    User git
+    IdentityFile ~/.ssh/isucon7_infra
 ```
 
 ---
