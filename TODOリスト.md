@@ -44,6 +44,7 @@
 
 ```
 sudo supervisorctl restart xxx
+sudo systemctl restart xxx
 ```
 
 ---
